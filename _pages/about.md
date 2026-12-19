@@ -27,6 +27,8 @@ According to CS ranking, UT Arlington is ranked <strong>Top-10</strong> among al
 News
 ======
 
+[Dec. 2026] : Two papers, ProvCode on static provenance extraction for verifiable trust in the AI supply chain and an empirical study on the security of AI-generated C++ code, are accepted to ICSE '27! Congrats to Emmanuel, Saif, Fadul, and collaborators!
+
 [Sep. 2026] : Two papers, CC-GS on low-memory 3D Gaussian Splatting training and LEAD on length-efficient adaptive reasoning for LLMs, are accepted to NeurIPS '26! Congrats to Jian, Songtao, and collaborators!
 
 [Sep. 2026] : Our collaborative paper on a dataflow-aware hardware architecture for neural-hybrid scientific lossy compression, FLARE, is accepted to ASP-DAC '27!

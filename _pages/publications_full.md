@@ -10,6 +10,14 @@ author_profile: true
 
 The students advised by me are <u>underlined</u>.
 ### 2027
+* ProvCode: Static Provenance Extraction for Verifiable Trust in the AI Supply Chain.<br/>
+<u>Emmanuel Emakhue Oseghale</u>, <u>Mohammad Shahedur Rahman</u>, <u>Runbang Hu</u>, <strong>Yuede Ji</strong><br/>
+<strong>[ICSE \'27]</strong>, 49th IEEE/ACM International Conference on Software Engineering (ICSE)<br/>
+
+* Evaluating the Security of AI-Generated C++ Code: An Empirical Comparison with Human Baselines.<br/>
+<u>Saif Uddin Mahmud</u>, <u>Fadul Sikder</u>, <strong>Yuede Ji</strong>, Haotian Zhang, Yu Lei<br/>
+<strong>[ICSE \'27]</strong>, 49th IEEE/ACM International Conference on Software Engineering (ICSE)<br/>
+
 * FLARE: A Dataflow-Aware and Scalable Hardware Architecture for Neural-Hybrid Scientific Lossy Compression.<br/>
 Wenqi Jia, Zhewen Hu, Baixi Sun, Yafan Huang, Jiannan Tian, Boyuan Zhang, Daoce Wang, Sian Jin, Luanzheng Guo, Sheng Di, <strong>Yuede Ji</strong>, Miao Yin<br/>
 <strong>[ASP-DAC \'27]</strong>, 32nd Asia and South Pacific Design Automation Conference (ASP-DAC)<br/>

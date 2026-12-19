@@ -11,6 +11,14 @@ author_profile: true
 Here is the [full publication list.](./publications_full.md) The students advised by me are <u>underlined</u>. 
 
 
+* ProvCode: Static Provenance Extraction for Verifiable Trust in the AI Supply Chain.<br/>
+<u>Emmanuel Emakhue Oseghale</u>, <u>Mohammad Shahedur Rahman</u>, <u>Runbang Hu</u>, <strong>Yuede Ji</strong><br/>
+<strong>[ICSE \'27]</strong>, 49th IEEE/ACM International Conference on Software Engineering (ICSE)<br/>
+
+* Evaluating the Security of AI-Generated C++ Code: An Empirical Comparison with Human Baselines.<br/>
+<u>Saif Uddin Mahmud</u>, <u>Fadul Sikder</u>, <strong>Yuede Ji</strong>, Haotian Zhang, Yu Lei<br/>
+<strong>[ICSE \'27]</strong>, 49th IEEE/ACM International Conference on Software Engineering (ICSE)<br/>
+
 * KSPine: Fast Parallel K Shortest Path Computation via Block-Cut+ Tree Decomposition and Dynamic Caching.<br/>
 <u>Weixi Chen</u>, <u>Runbang Hu</u>, <strong>Yuede Ji</strong><br/>
 <strong>[SC \'26]</strong>, International Conference for High Performance Computing, Networking, Storage, and Analysis (SC)<br/>
