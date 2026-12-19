@@ -64,10 +64,6 @@ Lei Cui, Junan Yin, Jiancong Cui, <strong>Yuede Ji</strong>, Peng Liu, Zhiyu Hao
 <strong>[TSE]</strong>, IEEE Transactions on Software Engineering<br/>
 
 
-* Fine-Grained Geo-Obfuscation to Protect Workers’ Location Privacy in Time-Sensitive Spatial Crowdsourcing. [[PDF]](https://openproceedings.org/2024/conf/edbt/paper-94.pdf)<br/>
-Chenxi Qiu, Sourabh Yadav, <strong>Yuede Ji</strong>, Anna Squicciarini, Ramanamurthy Dantu, Juanjuan Zhao, and Chengzhong Xu<br/>
-<strong>[EDBT \'24]</strong>, The 27th International Conference on Extending Database Technology (EDBT)<br/>
-
 * PeeK: A Prune-Centric Approach for K Shortest Path Computation.[[PDF]](../files/23_SC_PeeK.pdf)[[Code]](https://github.com/SC-Lab-Go/PeeK)<br/>
 <u>Wang Feng</u>, Shiyang Chen, Hang Liu, and <strong>Yuede Ji</strong><br/>
 <strong>[SC \'23]</strong>, International Conference for High Performance Computing, Networking, Storage, and Analysis (SC)<br/>
