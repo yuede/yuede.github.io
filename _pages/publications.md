@@ -39,13 +39,6 @@ Songtao Wei, Yi Li, Zhikai Li, Xu Hu, <strong>Yuede Ji</strong>, Guanpeng Li, Fe
 Rizky Ramadhana Putra Kusnaryanto, Osama Bajaber, Saimon Amanuel Tsegai, Teryl Taylor, Frederico Araujo, <strong>Yuede Ji</strong>, Peng Gao<br/>
 <strong>[CCS \'26]</strong>, ACM Conference on Computer and Communications Security (CCS)<br/>
 
-* TARA: A Two-Step Gradient-Based Reconstruction Attack against Federated Graph Classification.<br/>
-<u>Qianjun Wei</u>, Qiang Li, Binghui Wang, <strong>Yuede Ji</strong><br/>
-<strong>[SRDS \'26]</strong>, IEEE International Symposium on Reliable Distributed Systems (SRDS)<br/>
-
-* HuggingGraph: Understanding the Supply Chain of LLM Ecosystem. [[PDF]](https://arxiv.org/pdf/2507.14240)<br/>
-<u>Mohammad Shahedur Rahman</u>, Peng Gao, <strong>Yuede Ji</strong><br/>
-<strong>[CIKM \'25]</strong>, 34th ACM International Conference on Information and Knowledge Management (CIKM), 2025<br/>
 
 * BINGO: Radix-based Bias Factorization for Random Walk on Dynamic Graphs.[[PDF]](https://dl.acm.org/doi/10.1145/3689031.3717456)<br/>
 Pinhuan Wang, Chengying Huan, Zhibin Wang, Chen Tian, <strong>Yuede Ji</strong>, Hang Liu<br/>
@@ -54,14 +47,6 @@ Pinhuan Wang, Chengying Huan, Zhibin Wang, Chen Tian, <strong>Yuede Ji</strong>,
 * Code is not Natural Language: Unlock the Power of Semantics-Oriented Graph Representation for Binary Code Similarity Detection.<br/>
 Haojie He, Xingwei Lin, Ziang Weng, Ruijie Zhao, Shuitao Gan, Libo Chen, <strong>Yuede Ji</strong>, Jiashui Wang, Zhi Xue<br/>
 <strong>[USENIX Security \'24]</strong>, The 33rd USENIX Security Symposium<br/>
-
-* CloudCover: Enforcement of Multi-Hop Network Connections in Microservice Deployments.[[PDF]](./24_ACSAC_CloudCover.pdf)[[Slides]](https://www.acsac.org/2024/files/web/slides/brucker-hahn-219-cloudcover.pptx)<br/>
-Dalton A. Brucker-Hahn, <u>Wang Feng</u>, <u>Shanchao Li</u>, Matthew Petillo, Alexandru G. Bardas, Drew Davidson, <strong>Yuede Ji</strong><br/>
-<strong>[ACSAC \'24]</strong>, The 40th Annual Computer Security Applications Conference (ACSAC)<br/>
-
-* API2Vec++: Boosting API Sequence Representation for Malware Detection and Classification. [[PDF]](https://ieeexplore.ieee.org/document/10586831)[[Code]](https://github.com/Coming98/API2Vec)<br/>
-Lei Cui, Junan Yin, Jiancong Cui, <strong>Yuede Ji</strong>, Peng Liu, Zhiyu Hao, Xiaochun Yun<br/>
-<strong>[TSE]</strong>, IEEE Transactions on Software Engineering<br/>
 
 
 * PeeK: A Prune-Centric Approach for K Shortest Path Computation.[[PDF]](../files/23_SC_PeeK.pdf)[[Code]](https://github.com/SC-Lab-Go/PeeK)<br/>
@@ -79,22 +64,11 @@ Lei Cui<sup>\*</sup>, Jiancong Cui<sup>\*</sup>, <strong>Yuede Ji</strong>, Zhiy
 * TLPGNN: A Lightweight Two-Level Parallelism Paradigm for Graph Neural Network Computation on GPU. [[PDF]](../files/22_hpdc_TLPGNN.pdf)[[Code]](https://github.com/binfoo1993/TLPGNN)<br/>Qiang Fu, <strong>Yuede Ji</strong>, and H. Howie Huang,<br/><strong>[HPDC \'22]</strong>, ACM International Symposium on High-Performance Parallel and Distributed Computing<br/>
 Acceptance rate: 21/108 = 19%
 
-* Illuminati: Towards Explaining Graph Neural Networks for Cybersecurity Analysis. [[PDF]](../files/22_EuroSP_Illuminati.pdf)[[Code]](https://github.com/iHeartGraph/Illuminati)<br/>
-Haoyu He, <strong>Yuede Ji</strong>, and H. Howie Huang<br/><strong>[EuroS&P \'22]</strong>, IEEE European Symposium on Security and Privacy, 2022<br/>
-Acceptance rate: 42/141 = 29.8%
 
 * DEFInit: An Analysis of Exposed Android Init Routines. [[PDF]](../files/21_Security_DEFInit.pdf)[[PPT]](../files/21_Security_DEFInit_slides.pdf)<br/>
 <strong>Yuede Ji</strong>, Mohamed Elsabagh, Ryan Johnson, and Angelos Stavrou<br/><strong>[USENIX Security \'21]</strong>, the 30th USENIX Security Symposium<br/>
 Acceptance rate: 248/1319 = 18.8%
 
-* BugGraph: Differentiating Source-Binary Code Similarity with Graph Triplet-Loss Network. [[PDF]](../files/21_AsiaCCS_BugGraph.pdf)[[PPT]](../files/21_AsiaCCS_BugGraph_slides.pdf)<br/>
-<strong>Yuede Ji</strong>, Lei Cui, and H. Howie Huang<br/><strong>[AsiaCCS \'21]</strong>, The ACM Asia Conference on Computer and Communications Security<br/>
-Acceptance rate : 70/370 = 19%
-
-
-* Detecting Lateral Movement in Enterprise Computer Networks with Unsupervised Graph AI. [[PDF]](../files/20_RAID_lateral_movement.pdf)<br/>
-Benjamin Bowman, Craig Laprade, <strong>Yuede Ji</strong>, and H. Howie Huang<br/><strong>[RAID \'20]</strong>, The 23rd International Symposium on Research in Attacks, Intrusions and Defenses<br/>
-Acceptance rate: 31/121 = 25.6%
 
 * Aquila: Adaptive Parallel Computation of Graph Connectivity Queries. [[PDF]](../files/20_HPDC_Aquila.pdf)[[PPT]](../files/20_HPDC_Aquila_slides.pdf)[[Video]](https://youtu.be/CtkJtICiHRc)[[Code]](https://github.com/iHeartGraph/Aquila)<br/><strong>Yuede Ji</strong> and H. Howie Huang<br/><strong>[HPDC \'20]</strong>, The 29th International Symposium on High-Performance Parallel and Distributed Computing<br/>
 Acceptance rate: 16/71 = 22%
